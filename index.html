@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Second Prject</title>
+
+    <!-- ! işareti koyarak html standart iskeletini çağırarak başladık. -->
+
+    <!-- Style Css sayfamızı linkledik. -->
+    <link rel="stylesheet" href="./style.css" />
+
+    <!-- Import edilecek font ya da icon varsa yapıyoruz. -->
+    <style></style>
+    <!-- IconAwasome cdn import ile iconları da linkleyelim -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body>
+    <!-- Header Bölümü -->
+    <div class="header">
+      <div class="nav">
+        <div class="user-icon">
+          <i class="fa-solid fa-user"></i>
+        </div>
+
+        <div class="left">
+          <div class="nav-item">
+            <i class="fa-solid fa-mobile-screen"></i>
+            <a href="#">Get the app</a>
+          </div>
+        </div>
+
+        <div class="right">
+          <div class="nav-item">
+            <a href="#">Inverstor Relation</a>
+          </div>
+          <div class="nav-item">
+            <a href="#">Add Restaurant</a>
+          </div>
+          <div class="nav-item">
+            <a href="#">Login</a>
+          </div>
+          <div class="nav-item">
+            <a href="#">Signup</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Bölümü -->
+    <div class="main">
+      <img class="bg-image" src="./img/man.jpg" alt="bg-image" />
+
+      <div class="top">
+        <div class="center-content">
+          <img
+            id="logo"
+            src="./img/logotrans.png"
+            width="300px"
+            height="300px"
+            alt="logo"
+          />
+          <h2>
+            Discover the best food & drinks in
+            <span>Delhi NCR</span>
+            <div class="search-container">
+              <div class="location">
+                <input
+                  class="location-input"
+                  type="text"
+                  placeholder="Enter Your Location"
+                />
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+              <div class="line"></div>
+              <div class="search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input
+                  type="text"
+                  placeholder="Search for restaurant, cuisine or a dish lorem lorem lorem cuisine kitchen "
+                />
+              </div>
+            </div>
+          </h2>
+        </div>
+      </div>
+    </div>
+
+    <!-- option aslında istediğim ismi verebilirim hocayı takip etmek için option -->
+    <div class="options container">
+      <div class="option-card container">
+        <img src="./img/cart-1.jpg" alt="card-1" />
+
+        <div class="info">
+          <h2 class="info-title">Order Online</h2>
+          <p class="info-desc">
+            Lorem ipsum dolor ipsum dolor sit amet consectetur adipisicing.
+          </p>
+        </div>
+      </div>
+
+      <div class="option-card container">
+        <img src="./img/cart-2.jpg" alt="card-2" />
+
+        <div class="info">
+          <h2 class="info-title">Dining</h2>
+          <p class="info-desc">
+            Lorem ipsum dolor sit amet consectetur ipsum doloradipisicing.
+          </p>
+        </div>
+      </div>
+
+      <div class="option-card container">
+        <img src="./img/cart-3.jpg" alt="card-3" />
+
+        <div class="info">
+          <h2 class="info-title">Nightlife and Clubs</h2>
+          <p class="info-desc">
+            Lorem ipsum dolor sit amet consecteturipsum dolor adipisicing.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Collections Bölümü -->
+
+    <div class="collections container">
+      <div class="Colections-heading">
+        <h2 class="collection-title">Collections</h2>
+
+        <div class="subtitle-wrapper">
+          <h5 class="collection-subtitle">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          </h5>
+          <a class="see-more" href="#"
+            >All Collections in Delhi NCR
+            <i class="fa-solid fa-chevron-right"></i
+          ></a>
+        </div>
+        <div class="collection-list">
+          <div class="collection-card">
+            <img width="200px" src="./img/curt-1.jpg" alt="curt-1" />
+
+            <div class="info">
+              <h2 class="title">Winners of Zomato Restaurant Awards</h2>
+              <p class="place-count">
+                32 Places <i class="fa-solid fa-chevron-right"></i>
+              </p>
+            </div>
+          </div>
+          <div class="collection-card">
+            <img width="200px" src="./img/curt-2.jpg" alt="curt-2" />
+
+            <div class="info">
+              <h2 class="title">22 Best Insta-Worthy Places</h2>
+              <p class="place-count">
+                22 Places <i class="fa-solid fa-chevron-right"></i>
+              </p>
+            </div>
+          </div>
+
+          <div class="collection-card">
+            <img width="200px" src="./img/curt-3.jpg" alt="curt-3" />
+
+            <div class="info">
+              <h2 class="title">21 Romantic Dinning</h2>
+              <p class="place-count">
+                21 Places <i class="fa-solid fa-chevron-right"></i>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Popular Bölümü -->
+    <div class="popular container">
+      <h1 class="popular-title">
+        Popular Localities in and around <span> Delhi NCR</span>
+      </h1>
+
+      <div class="locations">
+        <div class="location-card">
+          <div class="location-info">
+            <h2 class="location-title">Connaught Place</h2>
+            <p class="location-count">252 Place</p>
+          </div>
+          <i class="fa-solid fa-chevron-right"></i>
+        </div>
+
+        <div class="location-card">
+          <div class="location-info">
+            <h2 class="location-title">Sector 29</h2>
+            <p class="location-count">144 Place</p>
+          </div>
+          <i class="fa-solid fa-chevron-right"></i>
+        </div>
+
+        <div class="location-card">
+          <div class="location-info">
+            <h2 class="location-title">Sector 18, Noida</h2>
+            <p class="location-count">205 Place</p>
+          </div>
+          <i class="fa-solid fa-chevron-right"></i>
+        </div>
+
+        <div class="location-card">
+          <div class="location-info">
+            <h2 class="location-title">Rajouri Garden</h2>
+            <p class="location-count">296 Place</p>
+          </div>
+          <i class="fa-solid fa-chevron-right"></i>
+        </div>
+
+        <div class="location-card">
+          <div class="location-info">
+            <h2 class="location-title">Saket</h2>
+            <p class="location-count">307 Place</p>
+          </div>
+          <i class="fa-solid fa-chevron-right"></i>
+        </div>
+
+        <div class="location-card">
+          <div class="location-info">
+            <h2 class="location-title">DLF Ciber City</h2>
+            <p class="location-count">153 Place</p>
+          </div>
+          <i class="fa-solid fa-chevron-right"></i>
+        </div>
+
+        <div class="location-card">
+          <div class="location-info">
+            <h2 class="location-title">Golf Course Road</h2>
+            <p class="location-count">154 Place</p>
+          </div>
+          <i class="fa-solid fa-chevron-right"></i>
+        </div>
+
+        <div class="location-card">
+          <div class="location-info">
+            <h2 class="location-title">DLF Phase 4</h2>
+            <p class="location-count">221 Place</p>
+          </div>
+          <i class="fa-solid fa-chevron-right"></i>
+        </div>
+
+        <div class="location-card last-card">
+          <p class="center-text">See More</p>
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- App Bölümü -->
+    <div class="app">
+      <div class="phone-image">
+        <img width="300px" src="./img/phone.png" alt="Phone" />
+      </div>
+
+      <div class="app-info">
+        <h2 class="info-title">Get the Zomato</h2>
+        <p class="info-desc">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores,
+          doloremque!
+        </p>
+
+        <div class="options">
+          <div class="option-item">
+            <input type="radio" name="option-item" id="email" />
+            <label for="email">E-Mail</label>
+          </div>
+
+          <div class="option-item">
+            <input type="radio" name="option-item" id="Phone" />
+            <label for="">Phone</label>
+          </div>
+        </div>
+
+        <form>
+          <input type="email" placeholder="E-Mail" />
+          <button>Share App Link</button>
+        </form>
+
+        <div class="store">
+          <p class="caption">Download app from</p>
+          <div class="logos">
+            <img src="./img/playstore.png" alt="Google Logo" />
+            <img src="./img/appstore.png" alt="Apple Logo" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Explore Bölümü -->
+
+    <div class="explore container">
+      <h2 class="title">Explore options ner me</h2>
+
+      <div class="explore-container">
+        <div class="explore-item">
+          <p class="text">Popular Cuisines near me</p>
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+
+        <div class="explore-item">
+          <p class="text">Popular Restaurant types near me</p>
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+
+        <div class="explore-item">
+          <p class="text">Top Restaurant Chains</p>
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+
+        <div class="explore-item">
+          <p class="text">Cities we deliver to</p>
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Son Bölümü -->
+
+    <div class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <img class="logo" src="./img/zomatologo.png" alt="zomato" />
+
+          <div class="footer-top-wrapper">
+            <div class="item">
+              <img width="50px" src="./img/turkey.png" alt="Turkey" />
+              <p>Turkey</p>
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+
+            <div class="item">
+              <p>English</p>
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+          </div>
+        </div>
+
+        <hr />
+        <div class="footer-bottom">
+          <div class="copyright">
+            By proceeding, you agree to our Terms of Service, Cookie Policy,
+            Privacy Policy and Content Policy. All trademarks belong to their
+            respective owners. &copy; 2025 Zomato Ltd. All Rights reserved.
+          </div>
+          <div class="madeby">Madey By: Umut Kaya</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

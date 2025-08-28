@@ -1,0 +1,544 @@
+@import url("https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Pacifico&family=Playwrite+AU+QLD:wght@100..400&display=swap");
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Berkshire Swash", serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+input {
+  border: none;
+  outline: none;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Bu Bölüme kadar Fontları import ettik, iconları import ettik, boşlukları sıfırladık, a etiketleri verildiğinde altı çizili olmasın dite a etiketlerine genel bir tanımlama yaptık, kullancı girişlerindeki çerçeveleri kaldırdık. ÖZetle sıfırdan başlamak için ilgili ön sıfırlamaları ve ilk ayarlamaları tamamladık. Şimdi siteyi kodlamaya başlıyoruz. */
+
+/*Header Bölümü ile başlıyoruz*/
+
+.header {
+  width: 100%;
+  position: absolute;
+  z-index: 10;
+}
+.header .nav {
+  background-color: transparent;
+  width: 80%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 17px 0px;
+}
+.header .nav .user-icon {
+  border: 1px solid rgb(207, 207, 207);
+  color: #ef4f5f;
+  font-size: 15px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.header .nav .nav-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: rgb(232, 232, 232);
+}
+
+.header .nav .nav-item a {
+  color: rgb(232, 232, 232);
+  font-size: 15px;
+  font-weight: 100px;
+}
+.header .right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header .right .nav-item a {
+  font-size: 18px;
+  padding: 8px;
+}
+
+/*Main Bölümü */
+
+.main .top {
+  position: relative;
+  height: calc(100vh - 300px);
+}
+
+.main .bg-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 570px;
+}
+
+.main .center-content {
+  position: absolute;
+  left: 50%;
+  bottom: calc(50% - 111px);
+  transform: translatex(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  gap: 30px;
+  width: 100%;
+  text-align: center;
+}
+.main .center-content #logo {
+  width: 300px;
+  height: 300px;
+  position: relative;
+}
+.main .center-content h2 {
+  font-size: 36px;
+  color: white;
+  font-weight: 200px;
+}
+
+.main .center-content h2 span {
+  font-weight: 500;
+}
+
+.main .center-content .search-container {
+  background-color: white;
+  display: flex;
+  gap: 10px;
+  height: 44px;
+  border: 1px solid rgb(232, 232, 232);
+  border-radius: 8px;
+  text-align: center;
+  align-items: center;
+  padding: 0px 10px;
+}
+
+.main .center-content .search-container i {
+  color: #ef4f5f;
+  margin: 0 10px;
+  font-size: 16px;
+}
+
+.main .center-content .search-container .location {
+  padding: 0 10px;
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+  height: 100%;
+  width: 240px;
+}
+
+.main .center-content .search-container .location input {
+  flex: 1;
+}
+
+.line {
+  height: 20px;
+  border: 1px solid rgb(207, 207, 207);
+}
+
+.main .center-content .search-container .search {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+  width: 530px;
+}
+.main .center-content .search-container .search input {
+  flex: 1;
+}
+
+/*Option Bölümü */
+
+.options {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.options .option-card {
+  border-radius: 12px;
+  width: 300px;
+  flex: 1 1 auto; /*Flex 1 1 auto 1. 1: flex-grow sayfa büyüdükçe ne kadar büyüsün. 2. 1: flex-shrink küçüldükçe ne kadar küçülsün. 3. Auto: flex-basis başlangıçta ne kadar bir alan kaplasın */
+  border: 1px solid #e8e8e8;
+  cursor: pointer;
+}
+
+.options .option-card img {
+  width: 100%;
+  height: 240px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.options .option-card .info {
+  padding: 10px 20px 16px;
+}
+
+.options .option-card .info .info-title {
+  font-size: 25px;
+  line-height: 32px;
+}
+
+.options .option-card .info .info-desc {
+  color: rgb(97, 97, 97);
+  font-size: 15px;
+}
+
+/*Collections Bölümü */
+
+.Colections-heading {
+  margin: 20px 0px;
+}
+
+.Colections-heading .collection-title {
+  font-size: 36 px;
+  font-weight: 600;
+}
+
+.Colections-heading .subtitle-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.Colections-heading .subtitle-wrapper .collection-subtitle {
+  font-size: 18px;
+  font-weight: 200;
+}
+
+.Colections-heading .subtitle-wrapper .see-more {
+  color: orange;
+  font-size: 16px;
+  font-weight: 200;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.collections .collection-list {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+}
+
+.collections .collection-list .collection-card {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  background-color: #727272;
+  width: 300px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.collections .collection-list .collection-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.collections .collection-list .collection-card .info {
+  padding: 20px;
+}
+
+.collections .collection-list .collection-card .info .title {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 18px;
+  color: white;
+  line-height: 24px;
+  margin-bottom: 10px;
+}
+
+.collections .collection-list .collection-card .info .place-count {
+  font-size: 15px;
+  color: white;
+}
+
+/*Popular Bölümü */
+
+.popular .popular-title {
+  font: 36px;
+  font-weight: 300;
+  margin: 20px 0;
+}
+
+.popular .popular-title span {
+  font-weight: 1000;
+}
+
+.popular .locations {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.popular .locations .location-card {
+  width: 30%;
+  padding: 12px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border: 1px solid rgb(232, 232, 232);
+  border-radius: 8px;
+}
+
+.popular .locations .location-card .location-title {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 24px;
+  margin: 5px 0;
+  white-space: nowrap;
+}
+
+.popular .locations .last-card {
+  justify-content: center;
+  height: 82px;
+}
+.popular .locations .last-card .center-text {
+  font-weight: 1000;
+}
+
+/*App Bölümü */
+
+.app {
+  background-color: rgb(255, 251, 247);
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.app .phone-image {
+  width: 200px;
+  height: 300px;
+}
+
+.app .phone-image img {
+  width: 100%;
+  height: 100%;
+}
+
+.app .app-info {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.app .app-info .info-title {
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 65px;
+}
+
+.app .app-info .info-desc {
+  font-size: 16px;
+  line-height: 32px;
+  color: rgb(54, 54, 54);
+}
+
+.app .app-info .options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 45%;
+  gap: 40px;
+}
+
+.app .app-info .options .option-item .label {
+  font-weight: 1000;
+}
+
+.app .app-info .options .option-item .input {
+  accent-color: rgb(239, 79, 95);
+}
+
+.app .app-info form {
+  display: flex;
+  gap: 10px;
+}
+.app .app-info form input {
+  padding: 13px 12px;
+  width: 100%;
+  border: 1px solid rgb(207, 207, 207);
+  font-size: 18px;
+  border-radius: 6px;
+}
+
+.app .app-info form button {
+  background-color: rgb(239, 79, 95);
+  border: none;
+  white-space: nowrap;
+  padding: 0 16px;
+  color: white;
+  font-size: 16px;
+  font-weight: 1000;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.app .app-info form button:hover {
+  background-color: rgb(242, 60, 78);
+}
+
+.app .app-info .store {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.app .app-info .store .caption {
+  font-size: 14px;
+  font-weight: 40px;
+  cursor: pointer;
+  object-fit: cover;
+}
+
+.app .app-info .store .logos img {
+  width: 137px;
+  height: 40px;
+  cursor: pointer;
+  object-fit: cover;
+}
+
+/*App Bölümü */
+
+.explore {
+  padding: 50px 30px;
+}
+
+.explore .title {
+  font-size: 30px;
+  font-weight: 1000;
+  margin: 20px 0px;
+}
+.explore .explore-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.explore .explore-container .explore-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid rgb(232, 232, 232);
+  padding: 20px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.explore .explore-container .explore-item .text {
+  font-weight: 500;
+  font-size: 20px;
+}
+
+/*Son Bölümü footer */
+
+.footer {
+  background-color: rgb(248, 248, 248);
+  padding: 20px;
+}
+
+.footer .footer-top .logo {
+  width: 137px;
+  height: 28px;
+  margin: 20px 0px;
+}
+
+.footer .footer-top .footer-top-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.footer .footer-top .footer-top-wrapper .item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid rgb(181, 181, 181);
+  padding: 8px 12px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.footer .footer-top .footer-top-wrapper .item img {
+  height: 24px;
+  width: 32px;
+  object-fit: cover;
+}
+
+.footer hr {
+  border: 1px solid rgb(207, 207, 207);
+  margin: 15px 0px;
+}
+
+.footer .footer-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-size: 13px;
+}
+
+@media (max-width: 1000px) {
+  .Colections-heading .subtitle-wrapper .see-more {
+    display: none;
+  }
+}
+
+@media (max-width: 800px) {
+  .nav {
+    justify-content: end !important;
+  }
+  .nav .right,
+  .nav .left {
+    display: none;
+  }
+  .nav .user-icon {
+    display: flex !important;
+  }
+  .popular .locations {
+    display: flex;
+    flex-direction: column;
+  }
+  .popular .locations .location-card {
+    width: 100%;
+  }
+  .collections .collection-list {
+    flex-direction: column;
+  }
+  .collections .collection-list .collection-card {
+    width: 100%;
+  }
+  .collections .collection-list .collection-card img {
+    height: 200px;
+  }
+}
